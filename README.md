@@ -11,12 +11,15 @@ included here or publicly available (see *Data* below).
 | --- | --- |
 | `code/` | Simulation and analysis code (see below) |
 | `data/` | Datasets used by the real-data scenarios (see *Data*) |
-| `results/tables/` | Delivered data tables of the manuscript (markdown) |
-| `results/seed30_tables/` | 30-seed extension tables (markdown) |
-| `results/supplementary_tables/` | Supplementary experiment tables and their json records |
-| `results/derived/` | Per-estimator-variant aggregation used by the supplementary comparisons |
-| `results/figures/` | The five figures of the manuscript (PDF) |
+| `results.zip` | Archive of the `results/` directory (the GitHub web uploader accepts at most 100 files per upload); it contains `results/tables/` (delivered data tables of the manuscript, markdown), `results/seed30_tables/` (30-seed extension tables, markdown), `results/supplementary_tables/` (supplementary experiment tables and their json records), `results/derived/` (per-estimator-variant aggregation used by the supplementary comparisons) and `results/figures/` (the five figures of the manuscript, PDF) |
 | `supplementary/` | Supplementary material: LaTeX source and compiled PDF (Tables S1--S4) |
+
+Extract `results.zip` at the repository root before running the scripts that read the
+results tables, so that the paths `results/tables`, `results/derived`, etc. exist:
+
+```bash
+unzip results.zip
+```
 
 ### Code
 
